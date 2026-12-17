@@ -10,9 +10,10 @@ namespace MvcBB.Gallery.Api
     {
         public string Id => "gallery";
         public string Name => "Gallery";
-        public string Version => "1.1.1";
+        public string Version => "1.1.2";
         public string MinCoreVersion => "1.0.0";
         public string? MaxCoreVersion => null;
+        public string? MinAppVersion => "1.6.3";
 
         public void ConfigureServices(IServiceCollection services, IConfiguration configuration)
         {
